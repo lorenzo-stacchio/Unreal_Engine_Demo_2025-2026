@@ -1,0 +1,24 @@
+# Normalizzazione fine riga: LF nel repository, CRLF su Windows al checkout
+* text=auto
+
+# Sorgenti e configurazioni
+*.cpp   text diff=cpp
+*.h     text diff=cpp
+*.cs    text diff=csharp
+*.ini   text
+*.uproject text
+*.uplugin  text
+*.md    text
+
+# Asset binari di Unreal: mai fare merge/diff testuale
+*.uasset binary
+*.umap   binary
+*.png    binary
+*.jpg    binary
+*.tga    binary
+*.exr    binary
+*.hdr    binary
+*.fbx    binary
+*.wav    binary
+*.mp3    binary
+*.mp4    binary

@@ -1,0 +1,88 @@
+# =====================================================================
+#  .gitignore - Unreal Engine 5.5 (progetto C++ + Blueprint)
+#  Corso "Programmazione avanzata di videogame e di sistemi di realtà
+#  virtuale" (W002137) - UNIVPM
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 1) Cartelle generate da Unreal / dal compilatore (si rigenerano da sole)
+# ---------------------------------------------------------------------
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/*/Intermediate/
+Build/Receipts/
+
+# Stesse cartelle dentro eventuali plugin di progetto
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# ---------------------------------------------------------------------
+# 2) File di IDE / soluzioni generate (si rigenerano con
+#    "Generate Visual Studio project files")
+# ---------------------------------------------------------------------
+*.sln
+*.suo
+*.user
+*.userprefs
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.opendb
+*.ipch
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+*.xcodeproj
+*.xcworkspace
+CMakeLists.txt
+Makefile
+compile_commands.json
+
+# ---------------------------------------------------------------------
+# 3) Output di compilazione / packaging
+# ---------------------------------------------------------------------
+*.obj
+*.o
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.app
+*.dylib
+*.so
+*.ipa
+*.apk
+*.target
+*.modules
+*.tmp
+Packaged/
+ArchivedBuilds/
+Windows/
+WindowsNoEditor/
+
+# ---------------------------------------------------------------------
+# 4) Asset di terze parti NON versionati (pesanti / con licenza propria)
+#    -> vanno riscaricati: vedi README, sezione "Asset da riscaricare"
+# ---------------------------------------------------------------------
+Content/StarterContent/
+Content/AnimalVarietyPack/
+Content/Fab/
+
+# File personali dell'editor (collezioni locali per utente)
+Content/Developers/
+Content/Collections/
+
+# ---------------------------------------------------------------------
+# 5) Sistema operativo
+# ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
