@@ -93,11 +93,21 @@ void AMyPawn::ApplyGravity(float DeltaTime)
 	}
 }
 
+void AMyPawn::LookUp(float Value)
+{
+	if (Value != 0.0f)
+	{
+		AddControllerPitchInput(Value);
+	}
+}
+
+
 // Called to bind functionality to input
 void AMyPawn::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 {
 	Super::SetupPlayerInputComponent(PlayerInputComponent);
 	PlayerInputComponent->BindAxis("MoveForward", this, &AMyPawn::MoveForward);
 	PlayerInputComponent->BindAxis("Turn", this, &AMyPawn::Turn);
+	PlayerInputComponent->BindAxis("LookUp", this, &AMyPawn::LookUp);
 }
 

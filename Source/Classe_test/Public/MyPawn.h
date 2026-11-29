@@ -37,6 +37,9 @@ public:
 	UFUNCTION(BluePrintCallable, Category = "Movement")
 	void Turn(float Value);
 
+	UFUNCTION(BluePrintCallable, Category = "Movement")
+	void LookUp(float Value);
+
 
 	// Movement component for the pawn
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Movement")
