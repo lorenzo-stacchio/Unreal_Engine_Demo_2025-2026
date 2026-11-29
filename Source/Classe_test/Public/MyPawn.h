@@ -55,4 +55,7 @@ public:
 
 	void ApplyGravity(float DeltaTime);
 
+
+	virtual UPawnMovementComponent* GetMovementComponent() const override;
+
 };

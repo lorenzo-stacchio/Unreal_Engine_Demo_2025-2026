@@ -29,6 +29,11 @@ AMyPawn::AMyPawn()
 	bUseControllerRotationYaw = true;
 }
 
+UPawnMovementComponent* AMyPawn::GetMovementComponent() const
+{
+	return MovementComponent.Get();
+}
+
 // Called when the game starts or when spawned
 void AMyPawn::BeginPlay()
 {
