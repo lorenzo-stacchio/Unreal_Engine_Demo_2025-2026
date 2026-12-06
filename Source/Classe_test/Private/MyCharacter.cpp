@@ -19,7 +19,6 @@ AMyCharacter::AMyCharacter()
 	bUseControllerRotationPitch = true;
 	bUseControllerRotationRoll = true;
 
-
 }
 
 // Called when the game starts or when spawned
