@@ -25,7 +25,7 @@ public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
-	UPROPERTY(VisibleAnywhere)
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Item")
 	class UStaticMeshComponent* Mesh;
 	
 	UPROPERTY(VisibleAnywhere, Category = "Item")
