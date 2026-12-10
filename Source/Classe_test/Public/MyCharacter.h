@@ -13,6 +13,16 @@
 #include "Components/InputComponent.h"
 #include "MyCharacter.generated.h"
 
+
+UENUM(BlueprintType)
+enum class CharacterState : uint8
+{
+	Unequipped UMETA(DisplayName = "Unequipped"),
+	Equipped UMETA(DisplayName = "Equipped"),
+	Attacking UMETA(DisplayName = "Attacking"),
+};
+
+
 UCLASS()
 class CLASSE_TEST_API AMyCharacter : public ACharacter
 {
@@ -43,5 +53,8 @@ public:
 	void MoveForward(float Value);
 	void MoveRight(float Value);
 	void Turn(float Value);
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "State")
+	CharacterState CurrentState = CharacterState::Unequipped;
 
 };
